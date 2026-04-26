@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+/* NAV */
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #020617;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #cbd5f5;
+    padding: 8px 12px;
+    background-color: #1e293b;
+    border-radius: 10px;
+}
+
+/* HERO */
+.hero {
+    padding: 40px;
+    margin: 20px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #3b82f6, #9333ea);
+}
+
+.hero h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    margin-bottom: 15px;
+}
+
+.hero-btn {
+    text-decoration: none;
+    padding: 10px 15px;
+    background-color: #020617;
+    color: white;
+    border-radius: 10px;
+}
+
+/* MAIN GRID */
+.content-layout {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* SIDEBAR */
+aside {
+    background-color: #020617;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.side-menu {
+    list-style: none;
+}
+
+.side-menu li {
+    margin: 10px 0;
+}
+
+.side-menu a {
+    text-decoration: none;
+    color: #cbd5f5;
+    background-color: #1e293b;
+    padding: 8px;
+    display: block;
+    border-radius: 8px;
+}
+
+/* GALLERY */
+article {
+    background-color: #020617;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* KÁRTYÁK */
+.card {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Bento méretek */
+.card.large {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.card.wide {
+    grid-column: span 2;
+}
+
+.card.tall {
+    grid-row: span 2;
+}
+
+/* CÍM */
+.card-title {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: rgba(0,0,0,0.6);
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin: 20px;
+    background-color: #020617;
+    border-radius: 10px;
+}
+
+@media (max-width: 1000px) {
+    .content-layout {
+        grid-template-columns: 1fr;
+    }
+
+    aside {
+        order: 2;
+    }
+
+    article {
+        order: 1;
+    }
+
+    .bento-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+
+    .menu {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero {
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 22px;
+    }
+
+    .bento-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        height: 160px;
+    }
+}
+@media (max-width: 700px) {
+
+    .menu {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero {
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 22px;
+    }
+
+    .bento-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        height: 160px;
+    }
+}
